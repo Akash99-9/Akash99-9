@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Akash Kumar 👋
 
-<!--
-**Akash99-9/Akash99-9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Diploma in Computer Science Engineering student from Bihar, India. I build practical AI tools, automation projects and web applications that solve real problems.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages:** Python, PHP, JavaScript, Java
+- **Web:** HTML, CSS, Bootstrap, MySQL
+- **Android:** Java, Android SDK, Gradle
+- **Interests:** AI tools, automation, digital marketing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **AI Invoice Generator** — GST-ready invoice generator for Indian freelancers with UPI payments, plus a US edition sold on Gumroad.
+- **Recipe Grocery App** — pick dishes and the app auto-builds your grocery list; also packaged as an Android APK.
+- **Hospital Management System** — PHP, MySQL and Bootstrap based hospital management project.
+- **Personal AI Agent Prototype** — chat, tools and notes in one personal assistant prototype.
+- **Clinic AI Receptionist** — AI receptionist demo for clinics.
+
+## 📫 Connect
+- Email: akashkumar993986@gmail.com
+- YouTube: [Tathyam](https://youtube.com/@tathyam-z8m) — Hindi facts & mystery channel
